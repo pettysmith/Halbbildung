@@ -1,6 +1,6 @@
 # Die Gestirne – Orakel der Kritischen Theorie
 
-**→ [lepettre.github.io/Halbbildung](https://lepettre.github.io/Halbbildung/)**
+**→ [pettysmith.github.io/Halbbildung](https://pettysmith.github.io/Halbbildung/)**
 
 Ein Horoskop, das keines ist: Statt Sternzeichen-Prognosen liefert *Die Gestirne* bei jedem Aufruf ein Zitat von Theodor W. Adorno, Max Horkheimer, Walter Benjamin oder Herbert Marcuse – mit Quellenangabe, Pixel-Porträt und einer kreisenden 1-Bit-Planetenanimation. Der Mond steht dann zum Beispiel „im Zeichen Adorno“.
 
@@ -73,4 +73,4 @@ Für den eigenen Code und die eigenen Grafiken ist derzeit keine Open-Source-Liz
 ## Kontakt
 
 J. Petter, 20457 Hamburg – info[at]jan-petter.de
-Impressum und Datenschutz: auf der [Website](https://lepettre.github.io/Halbbildung/#impressum)
+Impressum und Datenschutz: auf der [Website](https://pettysmith.github.io/Halbbildung/#impressum)
